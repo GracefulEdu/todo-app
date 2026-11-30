@@ -1,5 +1,7 @@
-print("1. ", end="")
-print("Eat pie")
+todo = [
+    "Eat pie",
+    "Drink water"
+]
 
-print("2. ", end="")
-print("drink water")
+for i, task in enumerate(todo):
+    print(f"{int(i) + 1}. {task}")
