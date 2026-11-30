@@ -1,7 +1,8 @@
 # Todo list as a list.
 todo = [
     "Eat pie",
-    "Drink water"
+    "Drink water",
+    "Make lemonade"
 ]
 
 # For each item in list, it formats it into this form.
