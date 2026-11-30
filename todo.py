@@ -2,7 +2,8 @@
 todo = [
     "Eat pie",
     "Drink water",
-    "Make Salsa"
+    "Make Salsa",
+    "Make lemonade"
 ]
 
 # For each item in list, it formats it into this form.
